@@ -142,18 +142,24 @@ learning:   AWS · Go · Microservices · System Design · CI/CD · ML/DL
 
 ---
 
-## 📊 GitHub Activity Dashboard
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="./assets/github-dashboard.svg" alt="GitHub Stats, Languages & Hourly Commit Rhythm" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nitingupta954&theme=2077" alt="GitHub Profile Details" />
 </p>
 
 <p align="center">
-  <img src="./assets/github-isometric.svg" alt="GitHub 3D Isometric Contribution Calendar & Streaks" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nitingupta954&theme=2077" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nitingupta954&theme=2077" alt="Top Languages by Repo" />
 </p>
 
 <p align="center">
-  <sub>Generated directly inside this repository from live GitHub API data via <a href="./.github/workflows/update-stats.yml">GitHub Actions</a> · Zero external widget dependencies</sub>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nitingupta954&theme=2077" alt="Top Languages by Commit" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nitingupta954&theme=2077&utcOffset=5.5" alt="Commits UTC +5:30" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=nitingupta954&background=0E1116&border=30363D&stroke=21262D&ring=38BDF8&fire=FACC15&currStreakNum=34D399&sideNums=FB7185&currStreakLabel=79C0FF&sideLabels=79C0FF&dates=8B949E&border_radius=10" alt="GitHub Streak" />
 </p>
 
 ---
