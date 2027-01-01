@@ -144,10 +144,7 @@ learning:   AWS · Go · Microservices · System Design · CI/CD · ML/DL
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nitingupta954&theme=2077" alt="GitHub Profile Details" />
-</p>
-
+ <p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nitingupta954&theme=2077" alt="GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nitingupta954&theme=2077" alt="Top Languages by Repo" />
@@ -175,7 +172,7 @@ learning:   AWS · Go · Microservices · System Design · CI/CD · ML/DL
 <p align="center">
   <sub>Profiles: <a href="https://codolio.com/profile/nitingupta92">Codolio (@nitingupta92)</a> · <a href="https://codeforces.com/profile/ng61315">Codeforces (ng61315)</a></sub>
 </p>
-
+</p>
 ---
 
 ## 📬 Let's Connect
