@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="100%">
+  <defs>
+    <linearGradient id="splineFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="559" rx="12" ry="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Top Summary Banner Card -->
+  <rect x="16" y="16" width="848" height="156" rx="10" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+  <rect x="476" y="24" width="370" height="24" rx="6" fill="#1c2128" stroke="#30363d"/><text x="661" y="40" text-anchor="middle" fill="#f59e0b" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Run "Update GitHub Profile Stats" workflow to sync</text>
+  <text x="34" y="44" fill="#fb7185" font-size="20" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">nitingupta954 (Nitin Gupta)</text>
+
+  <!-- Vector Icons for Summary Rows -->
+  <g fill="#facc15">
+    <circle cx="40" cy="64" r="4"/>
+    <circle cx="40" cy="88" r="4" fill="#38bdf8"/>
+    <circle cx="40" cy="112" r="4" fill="#34d399"/>
+    <rect x="34" y="131" width="12" height="9" rx="1.5" fill="none" stroke="#8b949e" stroke-width="1.3"/>
+    <path d="M34.5 131.5l5.5 4.5 5.5-4.5" fill="none" stroke="#8b949e" stroke-width="1.2"/>
+  </g>
+  <text x="54" y="68" fill="#79c0ff" font-size="12.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Contributions: Pending Action Sync</text>
+  <text x="54" y="92" fill="#79c0ff" font-size="12.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">0 Public Repositories · 0 Stars</text>
+  <text x="54" y="116" fill="#79c0ff" font-size="12.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Manual sync via GitHub Actions</text>
+  <text x="54" y="140" fill="#8b949e" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">ng61315@gmail.com</text>
+
+  <text x="824" y="34" text-anchor="end" fill="#79c0ff" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">contributions in the last year</text>
+  <line x1="440" y1="142" x2="824" y2="142" stroke="#30363d" stroke-width="1"/><text x="632.0" y="99.0" text-anchor="middle" fill="#6e7681" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Awaiting initial GitHub Action run</text>
+
+  <!-- Panel 1: Stats (Top Left) -->
+  <g transform="translate(16, 184)">
+    <rect width="416" height="172" rx="10" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="30" fill="#fb7185" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Stats</text>
+
+    <!-- Crisp Vector Metric Icons -->
+    <g stroke="#facc15" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="28,49 30,53 34,53.5 31,56.5 31.8,60.5 28,58.5 24.2,60.5 25,56.5 22,53.5 26,53" fill="#facc15"/>
+      <circle cx="28" cy="80" r="3.5"/>
+      <line x1="21" y1="80" x2="24.5" y2="80"/>
+      <line x1="31.5" y1="80" x2="35" y2="80"/>
+      <circle cx="25" cy="100" r="2"/>
+      <circle cx="25" cy="109" r="2"/>
+      <circle cx="31" cy="109" r="2"/>
+      <path d="M25 102v5M25 104c0-2 6-2 6 3"/>
+      <circle cx="28" cy="128" r="5"/>
+      <circle cx="28" cy="128" r="1.5" fill="#facc15"/>
+      <rect x="23" y="147" width="10" height="10" rx="1.5"/>
+      <line x1="23" y1="151" x2="33" y2="151"/>
+    </g>
+
+    <g font-size="12.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+      <text x="44" y="60" fill="#79c0ff">Total Stars:</text>
+      <text x="222" y="60" text-anchor="end" fill="#e6edf3" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text>
+
+      <text x="44" y="84" fill="#79c0ff">Total Commits (1y):</text>
+      <text x="222" y="84" text-anchor="end" fill="#e6edf3" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text>
+
+      <text x="44" y="108" fill="#79c0ff">Total PRs:</text>
+      <text x="222" y="108" text-anchor="end" fill="#e6edf3" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0 (0 1y)</text>
+
+      <text x="44" y="132" fill="#79c0ff">Total Issues:</text>
+      <text x="222" y="132" text-anchor="end" fill="#e6edf3" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0 (0 1y)</text>
+
+      <text x="44" y="156" fill="#79c0ff">Contributed to:</text>
+      <text x="222" y="156" text-anchor="end" fill="#e6edf3" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text>
+    </g>
+
+    <!-- Stylized Gold Octocat Emblem -->
+    <g transform="translate(272, 42) scale(3.8)">
+      <path fill="#facc15" fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+    </g>
+  </g>
+
+  <!-- Panel 2: Top Languages by Repo (Top Right) -->
+  <g transform="translate(448, 184)">
+    <rect width="416" height="172" rx="10" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="30" fill="#fb7185" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Top Languages by Repo</text>
+    <text x="22" y="95" fill="#8b949e" font-size="11.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Pending GitHub sync...</text>
+    <circle cx="318" cy="108" r="41" fill="none" stroke="#21262d" stroke-width="15"/>
+  </g>
+
+  <!-- Panel 3: Top Languages by Commit (Bottom Left) -->
+  <g transform="translate(16, 368)">
+    <rect width="416" height="172" rx="10" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="30" fill="#fb7185" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Top Languages by Commit</text>
+    <text x="22" y="95" fill="#8b949e" font-size="11.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Pending GitHub sync...</text>
+    <circle cx="318" cy="108" r="41" fill="none" stroke="#21262d" stroke-width="15"/>
+  </g>
+
+  <!-- Panel 4: Commits by Hour IST (Bottom Right) -->
+  <g transform="translate(448, 368)">
+    <rect width="416" height="172" rx="10" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <text x="22" y="30" fill="#fb7185" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Commits (UTC +5:30)</text>
+    <text x="392" y="30" text-anchor="end" fill="#6e7681" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">per day hour</text>
+    <line x1="34" y1="146.0" x2="390" y2="146.0" stroke="#21262d" stroke-width="1"/><text x="28" y="149.5" text-anchor="end" fill="#8b949e" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text><line x1="34" y1="99.0" x2="390" y2="99.0" stroke="#21262d" stroke-width="1"/><text x="28" y="102.5" text-anchor="end" fill="#8b949e" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text><line x1="34" y1="52.0" x2="390" y2="52.0" stroke="#21262d" stroke-width="1"/><text x="28" y="55.5" text-anchor="end" fill="#8b949e" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text>
+    <rect x="34.0" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><text x="39.7" y="161" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">0</text><rect x="48.8" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="63.7" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="78.5" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="93.3" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="108.2" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="123.0" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><text x="128.7" y="161" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">6</text><rect x="137.8" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="152.7" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="167.5" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="182.3" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="197.2" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="212.0" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><text x="217.7" y="161" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">12</text><rect x="226.8" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="241.7" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="256.5" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="271.3" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="286.2" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="301.0" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><text x="306.7" y="161" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">18</text><rect x="315.8" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="330.7" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="345.5" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="360.3" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><rect x="375.2" y="144.0" width="11.3" height="2.0" rx="2" fill="#21262d"/><text x="380.8" y="161" text-anchor="middle" fill="#8b949e" font-size="10" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">23</text>
+  </g>
+
+  <!-- Footer meta -->
+  <text x="20" y="553" fill="#6e7681" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Source: GitHub GraphQL API · Public GitHub activity</text>
+  <text x="860" y="553" text-anchor="end" fill="#6e7681" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Awaiting manual workflow run</text>
+</svg>

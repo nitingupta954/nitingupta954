@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 28" width="134" height="28">
+  <rect x="0.5" y="0.5" width="133" height="27" rx="3" ry="3" fill="#1F8ACB" stroke="#1F8ACB" stroke-opacity="0.35"/>
+  <rect x="11" y="13" width="3" height="7" rx="0.5" fill="#FACC15"/><rect x="15.5" y="9" width="3" height="11" rx="0.5" fill="#FFFFFF"/><rect x="20" y="11" width="3" height="9" rx="0.5" fill="#EF4444"/>
+  <text x="79" y="18" text-anchor="middle" fill="#FFFFFF" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-weight="700" font-size="10.5" letter-spacing="1.4">CODEFORCES</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 224" width="100%">
+  <rect x="0.5" y="0.5" width="879" height="223" rx="12" ry="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Top Header -->
+  <text x="20" y="34" fill="#fb7185" font-size="16" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Competitive Programming &amp; DSA</text>
+  <text x="20" y="51" fill="#8b949e" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">codolio.com/profile/nitingupta92 · 545 DSA · 185 CP · 13 Fundamentals</text>
+
+  <!-- Summary Pill Chips -->
+  <g transform="translate(486, 20)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="700">
+    <rect x="0" y="0" width="110" height="28" rx="6" fill="#10151d" stroke="#10B981" stroke-opacity="0.55"/>
+    <text x="55" y="18" text-anchor="middle" fill="#34D399">743 Solved</text>
+
+    <rect x="118" y="0" width="136" height="28" rx="6" fill="#10151d" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="186" y="18" text-anchor="middle" fill="#38BDF8">284 Active Days</text>
+
+    <rect x="262" y="0" width="116" height="28" rx="6" fill="#10151d" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="320" y="18" text-anchor="middle" fill="#FBBF24">58 Contests</text>
+  </g>
+
+  <!-- 4 Platform Cards -->
+  <g transform="translate(16, 66)">
+    <rect width="203" height="114" rx="8" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="203" height="3" rx="1.5" fill="#FFA116"/>
+    <circle cx="16" cy="22" r="4" fill="#FFA116"/>
+    <text x="26" y="26" fill="#e6edf3" font-size="13" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">LeetCode</text>
+
+    <text x="14" y="54" fill="#FFA116" font-size="20" font-weight="800" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1838</text>
+    <text x="189" y="53" text-anchor="end" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Max Rating</text>
+
+    <text x="14" y="75" fill="#c9d1d9" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">458 Solved · 19 Contests</text>
+    <text x="14" y="91" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">153 Easy · 265 Med · 40 Hard</text>
+    <text x="14" y="106" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Rank 595 · 211 Active Days</text>
+  </g>
+  <g transform="translate(231, 66)">
+    <rect width="203" height="114" rx="8" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="203" height="3" rx="1.5" fill="#38BDF8"/>
+    <circle cx="16" cy="22" r="4" fill="#38BDF8"/>
+    <text x="26" y="26" fill="#e6edf3" font-size="13" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Codeforces</text>
+
+    <text x="14" y="54" fill="#38BDF8" font-size="20" font-weight="800" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1436</text>
+    <text x="189" y="53" text-anchor="end" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Specialist</text>
+
+    <text x="14" y="75" fill="#c9d1d9" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">109 Solved · 19 Contests</text>
+    <text x="14" y="91" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">50 Active Days</text>
+    <text x="14" y="106" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Impl · Math · Greedy · BF</text>
+  </g>
+  <g transform="translate(446, 66)">
+    <rect width="203" height="114" rx="8" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="203" height="3" rx="1.5" fill="#F59E0B"/>
+    <circle cx="16" cy="22" r="4" fill="#F59E0B"/>
+    <text x="26" y="26" fill="#e6edf3" font-size="13" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">CodeChef</text>
+
+    <text x="14" y="54" fill="#F59E0B" font-size="20" font-weight="800" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">1436</text>
+    <text x="189" y="53" text-anchor="end" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Rating</text>
+
+    <text x="14" y="75" fill="#c9d1d9" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">76 Solved · 20 Contests</text>
+    <text x="14" y="91" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Starters 226 (Rated)</text>
+    <text x="14" y="106" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Rank 3634</text>
+  </g>
+  <g transform="translate(661, 66)">
+    <rect width="203" height="114" rx="8" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+    <rect x="0" y="0" width="203" height="3" rx="1.5" fill="#34D399"/>
+    <circle cx="16" cy="22" r="4" fill="#34D399"/>
+    <text x="26" y="26" fill="#e6edf3" font-size="13" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">GeeksforGeeks</text>
+
+    <text x="14" y="54" fill="#34D399" font-size="20" font-weight="800" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">100</text>
+    <text x="189" y="53" text-anchor="end" fill="#8b949e" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Solved</text>
+
+    <text x="14" y="75" fill="#c9d1d9" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">87 DSA · 13 Fundamentals</text>
+    <text x="14" y="91" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">31 Easy · 50 Med · 6 Hard</text>
+    <text x="14" y="106" fill="#8b949e" font-size="10.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">72 Active Days</text>
+  </g>
+
+  <!-- Bottom Milestones Strip -->
+  <rect x="16" y="188" width="848" height="24" rx="6" fill="#10151d" stroke="#21262d" stroke-width="1"/>
+  <circle cx="30" cy="200" r="3.5" fill="#facc15"/>
+  <text x="41" y="204" fill="#c9d1d9" font-size="11" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">Rank 4 in Bit by Bit Contest  ·  2x ServiceNow Certified  ·  CGPA 8.62 @ IIIT Bhagalpur</text>
+  <text x="850" y="204" text-anchor="end" fill="#8b949e" font-size="10.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">3 LC Badges (SQL · 100d · 50d)</text>
+</svg>

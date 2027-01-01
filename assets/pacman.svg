@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 56" width="620" height="56">
+  <defs>
+    <clipPath id="trackClip">
+      <rect x="1" y="1" width="618" height="54" rx="10" ry="10"/>
+    </clipPath>
+    <style>
+      @keyframes pacMove {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(485px); }
+      }
+      .arcade-runner {
+        animation: pacMove 8s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="619" height="55" rx="10" ry="10" fill="#07090f" stroke="#21262d" stroke-width="1"/>
+
+  <g clip-path="url(#trackClip)">
+    <line x1="16" y1="9" x2="604" y2="9" stroke="#1e3a8a" stroke-opacity="0.35" stroke-width="1.5"/>
+    <line x1="16" y1="47" x2="604" y2="47" stroke="#1e3a8a" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <circle cx="215" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.158;0.163;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="237" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.203;0.208;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="259" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.249;0.254;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="281" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.294;0.299;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="303" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.339;0.344;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="325" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.385;0.390;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="347" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.430;0.435;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="369" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.475;0.480;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="391" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.521;0.526;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="413" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.566;0.571;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="435" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.611;0.616;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="457" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.657;0.662;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="479" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.702;0.707;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="501" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.748;0.753;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="523" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.793;0.798;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="545" cy="28" r="2.3" fill="#e2e8f0">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.838;0.843;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="567" cy="28" r="5.2" fill="#fde68a">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.884;0.889;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+    <g class="arcade-runner">
+      <g transform="translate(56, 16)">
+        <path d="M12 0C5.4 0 0 5.4 0 12v12l3-2.5 3 2.5 3-2.5 3 2.5 3-2.5 3 2.5 3-2.5 3 2.5V12C24 5.4 18.6 0 12 0z" fill="#38bdf8"/>
+        <circle cx="8.5" cy="10" r="3" fill="#ffffff"/>
+        <circle cx="16.5" cy="10" r="3" fill="#ffffff"/>
+        <circle cx="9.7" cy="10" r="1.5" fill="#0f172a"/>
+        <circle cx="17.7" cy="10" r="1.5" fill="#0f172a"/>
+      </g>
+
+      <g transform="translate(88, 16)">
+        <path d="M12 0C5.4 0 0 5.4 0 12v12l3-2.5 3 2.5 3-2.5 3 2.5 3-2.5 3 2.5 3-2.5 3 2.5V12C24 5.4 18.6 0 12 0z" fill="#ef4444"/>
+        <circle cx="8.5" cy="10" r="3" fill="#ffffff"/>
+        <circle cx="16.5" cy="10" r="3" fill="#ffffff"/>
+        <circle cx="9.7" cy="10" r="1.5" fill="#0f172a"/>
+        <circle cx="17.7" cy="10" r="1.5" fill="#0f172a"/>
+      </g>
+
+      <g transform="translate(126, 28)">
+        <path fill="#facc15">
+          <animate attributeName="d"
+            values="M 0 0 L 12 -7 A 14 14 0 1 0 12 7 Z;
+                    M 0 0 L 14 -1 A 14 14 0 1 0 14 1 Z;
+                    M 0 0 L 12 -7 A 14 14 0 1 0 12 7 Z"
+            dur="0.28s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+  </g>
+</svg>
